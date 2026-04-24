@@ -18,7 +18,6 @@ Entregar uma API backend simples que permita:
 - validação de estoque suficiente
 - registro das retiradas para controle diário
 
-- [User Stores](https://github.com/Priscila-Alvesc/Controle_Suplemento/wiki/Backlog)
 
 # User Stories - Backend de Controle de Estoque de Suplementos
 
