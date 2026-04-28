@@ -86,6 +86,7 @@ Entregar uma API backend simples que permita:
 
 ### Critérios de aceitação
 - Dado que o usuário esteja autenticado e dentro das regras de uso, quando solicitar a retirada, então o sistema deve permitir apenas 1 dose por operação.
+- Dado que o usuário tente retirar quantidade inferior a 1 dose por solicitação, então o sistema deve rejeitar a requisição, pois a dose mínima de retirada é 1 unidade por vez.
 - Dado que o usuário tente retirar quantidade superior a 1 dose na mesma solicitação, quando a operação for validada, então o sistema deve rejeitar a requisição.
 - Dado que a retirada seja concluída com sucesso, quando a operação for finalizada, então o estoque deve ser atualizado conforme a quantidade retirada.
 
