@@ -1,9 +1,9 @@
-#Visão Geral
+# Visão Geral
 Este repositório contém o backend da aplicação de controle de estoque de suplementos.
 
 O objetivo inicial do sistema é permitir que usuários autenticados realizem a retirada de doses de suplemento, respeitando as regras de negócio definidas para autenticação, limite diário de consumo e controle de estoque.
 
-##Escopo Projeto
+## Escopo Projeto
 Entregar uma API backend simples que permita:
 
 cadastro de usuários
@@ -16,8 +16,8 @@ limite de 4 doses por usuário por dia
 validação de estoque suficiente
 registro das retiradas para controle diário
 
-User Stories - Backend de Controle de Estoque de Suplementos
-US01: Cadastro de usuário
+### User Stories - Backend de Controle de Estoque de Suplementos
+### US01: Cadastro de usuário
 Como usuário da aplicação
 Quero realizar meu cadastro no sistema
 Para obter acesso às funcionalidades disponíveis no backend
